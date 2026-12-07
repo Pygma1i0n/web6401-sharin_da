@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вики — Обратная связь</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/form.js"></script>
+</head>
+<body class="page page--flex">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <span class="brand__mark" aria-hidden="true">✦</span>
+      <span class="brand__name">Вики</span>
+    </a>
+    <nav class="top-nav" aria-label="Основная навигация">
+      <a class="top-nav__link" href="index.html">Главная</a>
+      <a class="top-nav__link" href="items.html">Предметы</a>
+      <a class="top-nav__link top-nav__link--active" href="request.html">Обратная связь</a>
+    </nav>
+    <div class="site-header__spacer"></div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="sidebar__content">
+        <h2 class="sidebar__heading">Разделы</h2>
+        <nav class="sidebar__nav" aria-label="Разделы сайта">
+          <a class="sidebar__link" href="index.html"><span class="sidebar__icon">⌂</span><span>Главная</span></a>
+          <a class="sidebar__link" href="items.html"><span class="sidebar__icon">✧</span><span>Предметы</span></a>
+          <a class="sidebar__link sidebar__link--active" href="request.html"><span class="sidebar__icon">✉</span><span>Обратная связь</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Обратная связь</span></div>
+      <div class="eyebrow">Связаться с редакцией</div>
+      <h1>Обратная связь</h1>
+      <div class="ornament-rule"><span>✧</span></div>
+      <p class="intro-text">Заполните форму, чтобы отправить сообщение.</p>
+
+      <form class="request-form" id="request-form">
+        <div class="request-form__field">
+          <label class="request-form__label" for="request-name">Имя</label>
+          <input class="request-form__control" id="request-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="request-form__field">
+          <label class="request-form__label" for="request-email">Электронная почта</label>
+          <input class="request-form__control" id="request-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="request-form__field">
+          <label class="request-form__label" for="request-topic">Тема сообщения</label>
+          <select class="request-form__control" id="request-topic" name="topic" required>
+            <option value="" selected disabled>Выберите тему</option>
+            <option value="Ошибка на сайте">Ошибка на сайте</option>
+            <option value="Предложение">Предложение</option>
+            <option value="Вопрос">Вопрос</option>
+          </select>
+        </div>
+        <div class="request-form__field">
+          <label class="request-form__label" for="request-message">Сообщение</label>
+          <textarea class="request-form__control request-form__control--textarea" id="request-message" name="message" rows="5" required></textarea>
+        </div>
+        <label class="request-form__consent">
+          <input name="consent" type="checkbox" required>
+          <span>Подтверждаю отправку заполненной формы</span>
+        </label>
+        <button class="request-form__submit" type="submit">Отправить сообщение</button>
+        <p class="request-form__status" id="request-status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </div>
+
+  <footer class="site-footer"><span>Вики</span><i>✦</i><a href="index.html">Главная</a><i>✦</i><a href="items.html">Предметы</a></footer>
+</body>
+</html>
