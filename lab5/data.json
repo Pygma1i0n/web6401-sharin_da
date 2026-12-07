@@ -1,0 +1,45 @@
+{
+  "/requests": {
+    "post": {
+      "data": [
+        {
+          "message": "Обращение успешно отправлено"
+        }
+      ]
+    }
+  },
+  "/items": {
+    "get": {
+      "data": [
+        {
+          "id": 1,
+          "title": "Пузановый крем",
+          "description": "Знаменитый пузановый крем, которым славиться Королевство Свон.",
+          "image": "images/6d7610e4-0667-4ebd-b14b-ddb8ed9ddc36.png",
+          "href": "item.html"
+        },
+        {
+          "id": 2,
+          "title": "Пузановый крем",
+          "description": "Знаменитый пузановый крем, которым славиться Королевство Свон.",
+          "image": "images/6d7610e4-0667-4ebd-b14b-ddb8ed9ddc36.png",
+          "href": "item.html"
+        },
+        {
+          "id": 3,
+          "title": "Пузановый крем",
+          "description": "Знаменитый пузановый крем, которым славиться Королевство Свон.",
+          "image": "images/6d7610e4-0667-4ebd-b14b-ddb8ed9ddc36.png",
+          "href": "item.html"
+        },
+        {
+          "id": 4,
+          "title": "Пузановый крем",
+          "description": "Знаменитый пузановый крем, которым славиться Королевство Свон.",
+          "image": "images/6d7610e4-0667-4ebd-b14b-ddb8ed9ddc36.png",
+          "href": "item.html"
+        }
+      ]
+    }
+  }
+}
